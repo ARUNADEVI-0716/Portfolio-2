@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+playwright-report/
+test-results/
+.qa-pdf/
+*.pdf
+!public/resume/arunadevi-m.pdf
+*.docx
